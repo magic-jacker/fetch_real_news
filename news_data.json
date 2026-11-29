@@ -1,48 +1,49 @@
 {
-  "timestamp": "2026-11-28T23:00:04.693020",
+  "timestamp": "2026-11-29T03:30:08.157944",
   "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 0,
+    "虎嗅": 2,
     "华尔街见闻": 0
   },
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [],
+    "tech": [
+      {
+        "title": "第一批靠AI短剧发财的人，已经被裁员了",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909254.html",
+        "source": "虎嗅",
+        "time": "2026-11-29 03:30"
+      }
+    ],
     "byd": [],
     "tencent": [],
     "fitness": [],
     "other": [
       {
-        "title": "车市净利率只剩1.5%，蔚小理集体踩刹车",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909187.html",
+        "title": "卖OA 软件最后都成了包工头",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909250.html",
         "source": "虎嗅",
-        "time": "2026-11-28 23:00"
-      },
-      {
-        "title": "从“慌啥子嘛”到“能不慌吗”：赵本山的窗，普通人的门",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909100.html",
-        "source": "虎嗅",
-        "time": "2026-11-28 23:00"
+        "time": "2026-11-29 03:30"
       }
     ]
   },
   "raw_news": [
     {
-      "title": "车市净利率只剩1.5%，蔚小理集体踩刹车",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909187.html",
+      "title": "第一批靠AI短剧发财的人，已经被裁员了",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909254.html",
       "source": "虎嗅",
-      "time": "2026-11-28 23:00"
+      "time": "2026-11-29 03:30"
     },
     {
-      "title": "从“慌啥子嘛”到“能不慌吗”：赵本山的窗，普通人的门",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909100.html",
+      "title": "卖OA 软件最后都成了包工头",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909250.html",
       "source": "虎嗅",
-      "time": "2026-11-28 23:00"
+      "time": "2026-11-29 03:30"
     }
   ]
 }
