@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T12:22:12.348677",
-  "total": 0,
+  "timestamp": "2026-11-29T20:44:03.447933",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -12,11 +12,38 @@
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [],
+    "tech": [
+      {
+        "title": "周末两条刷屏内容都关于Anthropic，人类工作终结：AI 股神的50条暴论，冯骥的全民分红",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909301.html",
+        "source": "虎嗅",
+        "time": "2026-11-29 20:44"
+      }
+    ],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "便利店之王的补课：从卖烟到卖饭",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909260.html",
+        "source": "虎嗅",
+        "time": "2026-11-29 20:44"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "周末两条刷屏内容都关于Anthropic，人类工作终结：AI 股神的50条暴论，冯骥的全民分红",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909301.html",
+      "source": "虎嗅",
+      "time": "2026-11-29 20:44"
+    },
+    {
+      "title": "便利店之王的补课：从卖烟到卖饭",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909260.html",
+      "source": "虎嗅",
+      "time": "2026-11-29 20:44"
+    }
+  ]
 }
