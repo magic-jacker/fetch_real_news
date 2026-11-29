@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T03:30:08.157944",
-  "total": 2,
+  "timestamp": "2026-11-29T12:22:12.348677",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -12,38 +12,11 @@
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [
-      {
-        "title": "第一批靠AI短剧发财的人，已经被裁员了",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909254.html",
-        "source": "虎嗅",
-        "time": "2026-11-29 03:30"
-      }
-    ],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "卖OA 软件最后都成了包工头",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909250.html",
-        "source": "虎嗅",
-        "time": "2026-11-29 03:30"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "第一批靠AI短剧发财的人，已经被裁员了",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909254.html",
-      "source": "虎嗅",
-      "time": "2026-11-29 03:30"
-    },
-    {
-      "title": "卖OA 软件最后都成了包工头",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909250.html",
-      "source": "虎嗅",
-      "time": "2026-11-29 03:30"
-    }
-  ]
+  "raw_news": []
 }
