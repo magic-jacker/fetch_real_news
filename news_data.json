@@ -1,49 +1,22 @@
 {
-  "timestamp": "2026-11-30T11:56:27.353792",
-  "total": 2,
+  "timestamp": "2026-12-01T00:35:07.451618",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 2,
+    "虎嗅": 1,
     "华尔街见闻": 0
   },
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [
-      {
-        "title": "我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909374.html",
-        "source": "虎嗅",
-        "time": "2026-11-30 11:56"
-      }
-    ],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "Anthropic要跑？马斯克急寻大租客",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909546.html",
-        "source": "虎嗅",
-        "time": "2026-11-30 11:56"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "Anthropic要跑？马斯克急寻大租客",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909546.html",
-      "source": "虎嗅",
-      "time": "2026-11-30 11:56"
-    },
-    {
-      "title": "我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909374.html",
-      "source": "虎嗅",
-      "time": "2026-11-30 11:56"
-    }
-  ]
+  "raw_news": []
 }
