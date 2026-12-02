@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-01T16:44:23.495321",
-  "total": 2,
+  "timestamp": "2026-12-02T14:12:14.550683",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -16,33 +16,7 @@
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "董明珠痛骂的造车害虫，到底是谁？",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909572.html",
-        "source": "虎嗅",
-        "time": "2026-12-01 16:44"
-      },
-      {
-        "title": "两个女性，一个25岁，一个31岁，都从事那种行业",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909724.html",
-        "source": "虎嗅",
-        "time": "2026-12-01 16:44"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "董明珠痛骂的造车害虫，到底是谁？",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909572.html",
-      "source": "虎嗅",
-      "time": "2026-12-01 16:44"
-    },
-    {
-      "title": "两个女性，一个25岁，一个31岁，都从事那种行业",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909724.html",
-      "source": "虎嗅",
-      "time": "2026-12-01 16:44"
-    }
-  ]
+  "raw_news": []
 }
