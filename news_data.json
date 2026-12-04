@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-04T09:03:11.648692",
-  "total": 0,
+  "timestamp": "2026-12-04T18:10:31.185810",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 2,
+    "虎嗅": 0,
     "华尔街见闻": 0
   },
   "categories": {
@@ -16,7 +16,33 @@
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "2026全球化标杆榜单揭晓：规则改写后，扎根深度成为比拼的关键",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911030.html",
+        "source": "虎嗅",
+        "time": "2026-12-04 18:10"
+      },
+      {
+        "title": "马斯克又放了一个“FSD入华烟雾弹”",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911044.html",
+        "source": "虎嗅",
+        "time": "2026-12-04 18:10"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "2026全球化标杆榜单揭晓：规则改写后，扎根深度成为比拼的关键",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911030.html",
+      "source": "虎嗅",
+      "time": "2026-12-04 18:10"
+    },
+    {
+      "title": "马斯克又放了一个“FSD入华烟雾弹”",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911044.html",
+      "source": "虎嗅",
+      "time": "2026-12-04 18:10"
+    }
+  ]
 }
