@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-03T16:42:15.939861",
-  "total": 2,
+  "timestamp": "2026-12-04T09:03:11.648692",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -12,38 +12,11 @@
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [
-      {
-        "title": "AI正在改变保险业的赚钱逻辑",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4910683.html",
-        "source": "虎嗅",
-        "time": "2026-12-03 16:42"
-      }
-    ],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "Agent落地：从“能用”到“有用”，中间隔着什么？",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909917.html",
-        "source": "虎嗅",
-        "time": "2026-12-03 16:42"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "AI正在改变保险业的赚钱逻辑",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4910683.html",
-      "source": "虎嗅",
-      "time": "2026-12-03 16:42"
-    },
-    {
-      "title": "Agent落地：从“能用”到“有用”，中间隔着什么？",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4909917.html",
-      "source": "虎嗅",
-      "time": "2026-12-03 16:42"
-    }
-  ]
+  "raw_news": []
 }
