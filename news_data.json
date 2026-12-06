@@ -1,49 +1,22 @@
 {
-  "timestamp": "2026-12-05T18:13:26.660157",
-  "total": 2,
+  "timestamp": "2026-12-06T00:19:25.062252",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 2,
+    "虎嗅": 1,
     "华尔街见闻": 0
   },
   "categories": {
     "finance": [],
-    "industry": [
-      {
-        "title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911181.html",
-        "source": "虎嗅",
-        "time": "2026-12-05 18:13"
-      }
-    ],
+    "industry": [],
     "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "黄仁勋为什么非要透露自己和黄乐睡了很多次？",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4910732.html",
-        "source": "虎嗅",
-        "time": "2026-12-05 18:13"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "梁文锋、闫俊杰、杨植麟，集体盯上机器人",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911181.html",
-      "source": "虎嗅",
-      "time": "2026-12-05 18:13"
-    },
-    {
-      "title": "黄仁勋为什么非要透露自己和黄乐睡了很多次？",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4910732.html",
-      "source": "虎嗅",
-      "time": "2026-12-05 18:13"
-    }
-  ]
+  "raw_news": []
 }
