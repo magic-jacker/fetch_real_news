@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-07T03:59:18.959610",
-  "total": 2,
+  "timestamp": "2026-12-07T14:34:59.392779",
+  "total": 1,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 0,
+    "虎嗅": 1,
     "华尔街见闻": 0
   },
   "categories": {
@@ -18,31 +18,19 @@
     "fitness": [],
     "other": [
       {
-        "title": "2026年的硅谷，新一代华人上桌",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911382.html",
+        "title": "Anthropic，当代最邪恶的公司？",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911634.html",
         "source": "虎嗅",
-        "time": "2026-12-07 03:59"
-      },
-      {
-        "title": "电商已死，死于“利润”而不是“交易”",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911393.html",
-        "source": "虎嗅",
-        "time": "2026-12-07 03:59"
+        "time": "2026-12-07 14:34"
       }
     ]
   },
   "raw_news": [
     {
-      "title": "2026年的硅谷，新一代华人上桌",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911382.html",
+      "title": "Anthropic，当代最邪恶的公司？",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911634.html",
       "source": "虎嗅",
-      "time": "2026-12-07 03:59"
-    },
-    {
-      "title": "电商已死，死于“利润”而不是“交易”",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911393.html",
-      "source": "虎嗅",
-      "time": "2026-12-07 03:59"
+      "time": "2026-12-07 14:34"
     }
   ]
 }
