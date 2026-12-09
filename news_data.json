@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T14:57:55.020272",
-  "total": 2,
+  "timestamp": "2026-12-09T01:05:47.475403",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -16,33 +16,7 @@
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "“科技狼王”孙正义的悬崖时刻",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911934.html",
-        "source": "虎嗅",
-        "time": "2026-12-08 14:57"
-      },
-      {
-        "title": "大厂公关手册：媒介、职权和跳槽指南",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911950.html",
-        "source": "虎嗅",
-        "time": "2026-12-08 14:57"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "“科技狼王”孙正义的悬崖时刻",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911934.html",
-      "source": "虎嗅",
-      "time": "2026-12-08 14:57"
-    },
-    {
-      "title": "大厂公关手册：媒介、职权和跳槽指南",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4911950.html",
-      "source": "虎嗅",
-      "time": "2026-12-08 14:57"
-    }
-  ]
+  "raw_news": []
 }
