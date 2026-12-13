@@ -1,49 +1,36 @@
 {
-  "timestamp": "2026-12-12T17:28:47.472828",
-  "total": 2,
+  "timestamp": "2026-12-13T06:59:13.620900",
+  "total": 1,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 2,
+    "虎嗅": 0,
     "华尔街见闻": 0
   },
   "categories": {
     "finance": [],
-    "industry": [
-      {
-        "title": "年末发旗舰手机，小米让人记住的却是眼镜和手表",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4912798.html",
-        "source": "虎嗅",
-        "time": "2026-12-12 17:28"
-      }
-    ],
+    "industry": [],
     "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
     "other": [
       {
-        "title": "起底“大Bench理论”生意经",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4913011.html",
+        "title": "曾把高铁静音车厢吹上热搜的人，怎么突然集体求“别把我分进去”",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4913073.html",
         "source": "虎嗅",
-        "time": "2026-12-12 17:28"
+        "time": "2026-12-13 06:59"
       }
     ]
   },
   "raw_news": [
     {
-      "title": "年末发旗舰手机，小米让人记住的却是眼镜和手表",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4912798.html",
+      "title": "曾把高铁静音车厢吹上热搜的人，怎么突然集体求“别把我分进去”",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4913073.html",
       "source": "虎嗅",
-      "time": "2026-12-12 17:28"
-    },
-    {
-      "title": "起底“大Bench理论”生意经",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4913011.html",
-      "source": "虎嗅",
-      "time": "2026-12-12 17:28"
+      "time": "2026-12-13 06:59"
     }
   ]
 }
