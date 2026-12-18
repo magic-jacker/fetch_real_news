@@ -1,22 +1,49 @@
 {
-  "timestamp": "2026-12-18T02:51:43.959747",
-  "total": 0,
+  "timestamp": "2026-12-18T08:55:47.429798",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 0,
+    "虎嗅": 2,
     "华尔街见闻": 0
   },
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [],
+    "tech": [
+      {
+        "title": "一天六万次审批，AI怎么也得了大厂病",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914593.html",
+        "source": "虎嗅",
+        "time": "2026-12-18 08:55"
+      }
+    ],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "用友，把战火烧向海外巨头腹地",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914609.html",
+        "source": "虎嗅",
+        "time": "2026-12-18 08:55"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "用友，把战火烧向海外巨头腹地",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914609.html",
+      "source": "虎嗅",
+      "time": "2026-12-18 08:55"
+    },
+    {
+      "title": "一天六万次审批，AI怎么也得了大厂病",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914593.html",
+      "source": "虎嗅",
+      "time": "2026-12-18 08:55"
+    }
+  ]
 }
