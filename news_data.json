@@ -1,22 +1,49 @@
 {
-  "timestamp": "2026-12-18T23:12:30.722416",
-  "total": 0,
+  "timestamp": "2026-12-19T02:23:48.098007",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 2,
+    "虎嗅": 0,
     "华尔街见闻": 0
   },
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [],
+    "tech": [
+      {
+        "title": "Gemini又上新了，人人可用的新模型再次刷新AI斩杀线",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914796.html",
+        "source": "虎嗅",
+        "time": "2026-12-19 02:23"
+      }
+    ],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "护工月薪过万的背后，“一头在医院，一头在法院”",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914598.html",
+        "source": "虎嗅",
+        "time": "2026-12-19 02:23"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "护工月薪过万的背后，“一头在医院，一头在法院”",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914598.html",
+      "source": "虎嗅",
+      "time": "2026-12-19 02:23"
+    },
+    {
+      "title": "Gemini又上新了，人人可用的新模型再次刷新AI斩杀线",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914796.html",
+      "source": "虎嗅",
+      "time": "2026-12-19 02:23"
+    }
+  ]
 }
