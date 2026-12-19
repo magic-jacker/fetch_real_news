@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T18:38:21.438131",
-  "total": 0,
+  "timestamp": "2026-12-19T21:46:16.725678",
+  "total": 1,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -16,7 +16,21 @@
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "一笔收购，创始人套现114亿",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914890.html",
+        "source": "虎嗅",
+        "time": "2026-12-19 21:46"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "一笔收购，创始人套现114亿",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914890.html",
+      "source": "虎嗅",
+      "time": "2026-12-19 21:46"
+    }
+  ]
 }
