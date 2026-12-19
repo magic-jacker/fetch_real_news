@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T02:23:48.098007",
+  "timestamp": "2026-12-19T08:12:14.174714",
   "total": 2,
   "sources": {
     "财联社电报": 0,
@@ -12,38 +12,37 @@
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [
-      {
-        "title": "Gemini又上新了，人人可用的新模型再次刷新AI斩杀线",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914796.html",
-        "source": "虎嗅",
-        "time": "2026-12-19 02:23"
-      }
-    ],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
     "other": [
       {
-        "title": "护工月薪过万的背后，“一头在医院，一头在法院”",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914598.html",
+        "title": "让浙大学生孙俊涵站上风口浪尖的JEPA，到底“试图解决”什么？",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914795.html",
         "source": "虎嗅",
-        "time": "2026-12-19 02:23"
+        "time": "2026-12-19 08:12"
+      },
+      {
+        "title": "“梁文锋投的项目，一个都看不懂”",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914856.html",
+        "source": "虎嗅",
+        "time": "2026-12-19 08:12"
       }
     ]
   },
   "raw_news": [
     {
-      "title": "护工月薪过万的背后，“一头在医院，一头在法院”",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914598.html",
+      "title": "让浙大学生孙俊涵站上风口浪尖的JEPA，到底“试图解决”什么？",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914795.html",
       "source": "虎嗅",
-      "time": "2026-12-19 02:23"
+      "time": "2026-12-19 08:12"
     },
     {
-      "title": "Gemini又上新了，人人可用的新模型再次刷新AI斩杀线",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914796.html",
+      "title": "“梁文锋投的项目，一个都看不懂”",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4914856.html",
       "source": "虎嗅",
-      "time": "2026-12-19 02:23"
+      "time": "2026-12-19 08:12"
     }
   ]
 }
