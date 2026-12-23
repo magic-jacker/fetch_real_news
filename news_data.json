@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-22T23:25:00.556477",
-  "total": 2,
+  "timestamp": "2026-12-23T03:26:57.667276",
+  "total": 1,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -11,39 +11,26 @@
   },
   "categories": {
     "finance": [],
-    "industry": [
-      {
-        "title": "美国331票对0票，芯片封锁正在进入新阶段，对中国的影响却越来越小",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915653.html",
-        "source": "虎嗅",
-        "time": "2026-12-22 23:24"
-      }
-    ],
-    "tech": [
-      {
-        "title": "“没有希望了”马斯克一句话引爆恐慌：连Meta都难借钱，你们更没戏",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915918.html",
-        "source": "虎嗅",
-        "time": "2026-12-22 23:24"
-      }
-    ],
+    "industry": [],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "一觉醒来，具身智能的家被偷了",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915921.html",
+        "source": "虎嗅",
+        "time": "2026-12-23 03:26"
+      }
+    ]
   },
   "raw_news": [
     {
-      "title": "“没有希望了”马斯克一句话引爆恐慌：连Meta都难借钱，你们更没戏",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915918.html",
+      "title": "一觉醒来，具身智能的家被偷了",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915921.html",
       "source": "虎嗅",
-      "time": "2026-12-22 23:24"
-    },
-    {
-      "title": "美国331票对0票，芯片封锁正在进入新阶段，对中国的影响却越来越小",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915653.html",
-      "source": "虎嗅",
-      "time": "2026-12-22 23:24"
+      "time": "2026-12-23 03:26"
     }
   ]
 }
