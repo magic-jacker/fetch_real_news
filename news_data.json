@@ -1,22 +1,49 @@
 {
-  "timestamp": "2026-12-24T02:48:49.818364",
-  "total": 0,
+  "timestamp": "2026-12-24T09:33:06.788537",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 0,
+    "虎嗅": 2,
     "华尔街见闻": 0
   },
   "categories": {
-    "finance": [],
+    "finance": [
+      {
+        "title": "A股上市公司贫富差距扩大背后，哪些公司亏着钱还在给高管加薪？",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915784.html",
+        "source": "虎嗅",
+        "time": "2026-12-24 09:33"
+      }
+    ],
     "industry": [],
     "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "租来的精英：中国互联网职业精英迎来退场时刻",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916557.html",
+        "source": "虎嗅",
+        "time": "2026-12-24 09:33"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "A股上市公司贫富差距扩大背后，哪些公司亏着钱还在给高管加薪？",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4915784.html",
+      "source": "虎嗅",
+      "time": "2026-12-24 09:33"
+    },
+    {
+      "title": "租来的精英：中国互联网职业精英迎来退场时刻",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916557.html",
+      "source": "虎嗅",
+      "time": "2026-12-24 09:33"
+    }
+  ]
 }
