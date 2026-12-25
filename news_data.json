@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-25T01:57:29.642278",
-  "total": 0,
+  "timestamp": "2026-12-25T08:21:51.197730",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -12,11 +12,38 @@
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [],
+    "tech": [
+      {
+        "title": "AI让资本和劳动变成同一件事，工资最终会趋近于０？",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916796.html",
+        "source": "虎嗅",
+        "time": "2026-12-25 08:21"
+      }
+    ],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "上海刚罚完网约车平台5000万，反手就收编了高德？",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916823.html",
+        "source": "虎嗅",
+        "time": "2026-12-25 08:21"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "上海刚罚完网约车平台5000万，反手就收编了高德？",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916823.html",
+      "source": "虎嗅",
+      "time": "2026-12-25 08:21"
+    },
+    {
+      "title": "AI让资本和劳动变成同一件事，工资最终会趋近于０？",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916796.html",
+      "source": "虎嗅",
+      "time": "2026-12-25 08:21"
+    }
+  ]
 }
