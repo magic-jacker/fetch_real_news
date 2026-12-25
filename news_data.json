@@ -1,49 +1,48 @@
 {
-  "timestamp": "2026-12-25T08:21:51.197730",
+  "timestamp": "2026-12-25T15:51:26.397116",
   "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
     "36氪": 0,
     "钛媒体": 0,
-    "虎嗅": 0,
+    "虎嗅": 2,
     "华尔街见闻": 0
   },
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [
-      {
-        "title": "AI让资本和劳动变成同一件事，工资最终会趋近于０？",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916796.html",
-        "source": "虎嗅",
-        "time": "2026-12-25 08:21"
-      }
-    ],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
     "other": [
       {
-        "title": "上海刚罚完网约车平台5000万，反手就收编了高德？",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916823.html",
+        "title": "2026，一个北美传播人的年终心得",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917090.html",
         "source": "虎嗅",
-        "time": "2026-12-25 08:21"
+        "time": "2026-12-25 15:51"
+      },
+      {
+        "title": "吴永辉走后，字节没了背锅侠",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917050.html",
+        "source": "虎嗅",
+        "time": "2026-12-25 15:51"
       }
     ]
   },
   "raw_news": [
     {
-      "title": "上海刚罚完网约车平台5000万，反手就收编了高德？",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916823.html",
+      "title": "2026，一个北美传播人的年终心得",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917090.html",
       "source": "虎嗅",
-      "time": "2026-12-25 08:21"
+      "time": "2026-12-25 15:51"
     },
     {
-      "title": "AI让资本和劳动变成同一件事，工资最终会趋近于０？",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4916796.html",
+      "title": "吴永辉走后，字节没了背锅侠",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917050.html",
       "source": "虎嗅",
-      "time": "2026-12-25 08:21"
+      "time": "2026-12-25 15:51"
     }
   ]
 }
