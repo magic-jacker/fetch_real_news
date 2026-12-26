@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-26T06:49:52.972268",
-  "total": 0,
+  "timestamp": "2026-12-26T13:50:15.216594",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -16,7 +16,33 @@
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "一个时代结束了：网红阶层正大面积破产",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917123.html",
+        "source": "虎嗅",
+        "time": "2026-12-26 13:50"
+      },
+      {
+        "title": "晚安，学妹：关于职场霸凌和优绩主义",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917258.html",
+        "source": "虎嗅",
+        "time": "2026-12-26 13:50"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "一个时代结束了：网红阶层正大面积破产",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917123.html",
+      "source": "虎嗅",
+      "time": "2026-12-26 13:50"
+    },
+    {
+      "title": "晚安，学妹：关于职场霸凌和优绩主义",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917258.html",
+      "source": "虎嗅",
+      "time": "2026-12-26 13:50"
+    }
+  ]
 }
