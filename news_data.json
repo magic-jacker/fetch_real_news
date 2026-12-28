@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T10:29:35.155562",
-  "total": 2,
+  "timestamp": "2026-12-28T20:59:14.376665",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -12,38 +12,11 @@
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [
-      {
-        "title": "OpenAI，等不起了",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917540.html",
-        "source": "虎嗅",
-        "time": "2026-12-28 10:29"
-      }
-    ],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "在小县城，该怎么开一人公司？",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917449.html",
-        "source": "虎嗅",
-        "time": "2026-12-28 10:29"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "在小县城，该怎么开一人公司？",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917449.html",
-      "source": "虎嗅",
-      "time": "2026-12-28 10:29"
-    },
-    {
-      "title": "OpenAI，等不起了",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4917540.html",
-      "source": "虎嗅",
-      "time": "2026-12-28 10:29"
-    }
-  ]
+  "raw_news": []
 }
