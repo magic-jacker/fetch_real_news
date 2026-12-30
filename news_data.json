@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-29T18:57:46.635302",
-  "total": 2,
+  "timestamp": "2026-12-30T00:01:29.687589",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -12,38 +12,11 @@
   "categories": {
     "finance": [],
     "industry": [],
-    "tech": [
-      {
-        "title": "AI时代，如何科学“睡大觉”",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918056.html",
-        "source": "虎嗅",
-        "time": "2026-12-29 18:57"
-      }
-    ],
+    "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "日本的衰落很明显：今年关于日本的几个有意思数据",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918005.html",
-        "source": "虎嗅",
-        "time": "2026-12-29 18:57"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "日本的衰落很明显：今年关于日本的几个有意思数据",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918005.html",
-      "source": "虎嗅",
-      "time": "2026-12-29 18:57"
-    },
-    {
-      "title": "AI时代，如何科学“睡大觉”",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918056.html",
-      "source": "虎嗅",
-      "time": "2026-12-29 18:57"
-    }
-  ]
+  "raw_news": []
 }
