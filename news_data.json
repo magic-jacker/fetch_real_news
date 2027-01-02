@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01T23:54:38.687784",
-  "total": 2,
+  "timestamp": "2027-01-02T03:47:39.718099",
+  "total": 0,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -16,33 +16,7 @@
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": [
-      {
-        "title": "如何在一天之内改变你的一生",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918945.html",
-        "source": "虎嗅",
-        "time": "2027-01-01 23:54"
-      },
-      {
-        "title": "这家中国公司如何把三星挤下去，成为全球第二大智能戒指品牌",
-        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918969.html",
-        "source": "虎嗅",
-        "time": "2027-01-01 23:54"
-      }
-    ]
+    "other": []
   },
-  "raw_news": [
-    {
-      "title": "如何在一天之内改变你的一生",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918945.html",
-      "source": "虎嗅",
-      "time": "2027-01-01 23:54"
-    },
-    {
-      "title": "这家中国公司如何把三星挤下去，成为全球第二大智能戒指品牌",
-      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4918969.html",
-      "source": "虎嗅",
-      "time": "2027-01-01 23:54"
-    }
-  ]
+  "raw_news": []
 }
