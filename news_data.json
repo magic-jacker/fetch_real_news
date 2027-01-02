@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-02T17:11:54.982472",
-  "total": 0,
+  "timestamp": "2027-01-02T21:44:47.959151",
+  "total": 2,
   "sources": {
     "财联社电报": 0,
     "财联社财经": 0,
@@ -11,12 +11,39 @@
   },
   "categories": {
     "finance": [],
-    "industry": [],
+    "industry": [
+      {
+        "title": "马斯克和杨立昆抖出了特斯拉机器人的AI底牌",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4919245.html",
+        "source": "虎嗅",
+        "time": "2027-01-02 21:44"
+      }
+    ],
     "tech": [],
     "byd": [],
     "tencent": [],
     "fitness": [],
-    "other": []
+    "other": [
+      {
+        "title": "茅于轼去世：聪明人太多了，缺的是有独立精神的人",
+        "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4919233.html",
+        "source": "虎嗅",
+        "time": "2027-01-02 21:44"
+      }
+    ]
   },
-  "raw_news": []
+  "raw_news": [
+    {
+      "title": "马斯克和杨立昆抖出了特斯拉机器人的AI底牌",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4919245.html",
+      "source": "虎嗅",
+      "time": "2027-01-02 21:44"
+    },
+    {
+      "title": "茅于轼去世：聪明人太多了，缺的是有独立精神的人",
+      "url": "https://www.huxiu.comhttps://www.huxiu.com/article/4919233.html",
+      "source": "虎嗅",
+      "time": "2027-01-02 21:44"
+    }
+  ]
 }
